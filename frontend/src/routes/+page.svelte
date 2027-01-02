@@ -298,9 +298,8 @@
           type="text"
         />
         <p class="mt-3 text-sm leading-relaxed text-drift">
-          Find it in any zKillboard URL: <span class="font-mono text-xs"
-            >zkillboard.com/character/&lt;id&gt;</span
-          >
+          Find it in any zKillboard URL:
+          <span class="font-mono text-xs">zkillboard.com/character/&lt;id&gt;</span>
         </p>
 
         <div class="mt-6 border border-plate bg-hull p-4">
@@ -336,9 +335,9 @@
           Configure
         </p>
 
-        <label class="mt-6 block text-sm font-medium" for="visible-killmails"
-          >Visible killmails</label
-        >
+        <label class="mt-6 block text-sm font-medium" for="visible-killmails">
+          Visible killmails
+        </label>
         <input
           id="visible-killmails"
           value={count}
@@ -350,11 +349,13 @@
           type="number"
         />
         <p class="mt-2 text-sm leading-relaxed text-drift">
-          Caps the cards on screen; extra kills collapse into a +N tile. Maximum {maxVisibleKillmails}.
+          Caps the cards on screen; extra kills collapse into a +N tile. Maximum
+          {maxVisibleKillmails}.
         </p>
 
-        <label class="mt-6 block text-sm font-medium" for="killmail-age">Killmail age (hours)</label
-        >
+        <label class="mt-6 block text-sm font-medium" for="killmail-age">
+          Killmail age (hours)
+        </label>
         <input
           id="killmail-age"
           value={hours}
@@ -366,7 +367,8 @@
           type="number"
         />
         <p class="mt-2 text-sm leading-relaxed text-drift">
-          Only kills newer than this show up, in cards and totals. Maximum {maxKillmailAgeHours} hours.
+          Only kills newer than this show up, in cards and totals. Maximum
+          {maxKillmailAgeHours} hours.
         </p>
 
         <label class="mt-6 flex items-center gap-3">
@@ -464,9 +466,9 @@
                 <path d="M7 17 17 7M9 7h8v8" />
               </svg>
             </span>
-            <span class="mt-1 block text-sm leading-relaxed text-drift"
-              >Monthly support for hosting and development.</span
-            >
+            <span class="mt-1 block text-sm leading-relaxed text-drift">
+              Monthly support for hosting and development.
+            </span>
           </span>
         </a>
         <button
@@ -487,9 +489,9 @@
             <span class={['block font-medium', copied === 'isk' && 'text-confirm']}>
               {copied === 'isk' ? 'Copied to clipboard' : 'In-game ISK'}
             </span>
-            <span class="mt-1 block text-sm leading-relaxed text-drift"
-              >Send ISK to Nicolas Kion. Click to copy the name.</span
-            >
+            <span class="mt-1 block text-sm leading-relaxed text-drift">
+              Send ISK to Nicolas Kion. Click to copy the name.
+            </span>
           </span>
         </button>
         <a
@@ -515,9 +517,9 @@
                 <path d="M7 17 17 7M9 7h8v8" />
               </svg>
             </span>
-            <span class="mt-1 block text-sm leading-relaxed text-drift"
-              >EVE market tools from the same developer.</span
-            >
+            <span class="mt-1 block text-sm leading-relaxed text-drift">
+              EVE market tools from the same developer.
+            </span>
           </span>
         </a>
         <a
@@ -543,9 +545,9 @@
                 <path d="M7 17 17 7M9 7h8v8" />
               </svg>
             </span>
-            <span class="mt-1 block text-sm leading-relaxed text-drift"
-              >Wormhole tooling from the same developer.</span
-            >
+            <span class="mt-1 block text-sm leading-relaxed text-drift">
+              Wormhole tooling from the same developer.
+            </span>
           </span>
         </a>
       </div>
@@ -555,9 +557,9 @@
           Spread it in chat
         </p>
         <p class="mt-2 max-w-2xl text-sm leading-relaxed text-drift">
-          Viewers will ask about the overlay mid-fight. A <span class="font-mono text-starlight"
-            >!killfeed</span
-          > chat command answers for you and sends them here to set up their own.
+          Viewers will ask about the overlay mid-fight. A
+          <span class="font-mono text-starlight">!killfeed</span> chat command answers for you and
+          sends them here to set up their own.
         </p>
         <div class="mt-3 flex flex-wrap items-stretch gap-3">
           <code

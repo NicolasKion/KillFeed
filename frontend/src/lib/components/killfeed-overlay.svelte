@@ -100,7 +100,11 @@
               )})"
               class="relative aspect-square w-full bg-cover bg-center"
             >
-              {#if showMeta && killmail.ship_meta_group_id != null && META_BADGES[killmail.ship_meta_group_id]}
+              {#if
+                showMeta &&
+                killmail.ship_meta_group_id != null &&
+                META_BADGES[killmail.ship_meta_group_id]
+              }
                 <img
                   alt={META_BADGES[killmail.ship_meta_group_id].label}
                   title={META_BADGES[killmail.ship_meta_group_id].label}
